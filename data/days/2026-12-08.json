@@ -1,0 +1,141 @@
+{
+  "candidates": {
+    "champion": {
+      "score": {
+        "components": {
+          "composition": 9.385,
+          "contrast": 10.0,
+          "coverage": 8.123,
+          "novelty": 0.0,
+          "stroke_length": 9.104,
+          "weather_fit": 8.684
+        },
+        "total": 7.955
+      }
+    },
+    "critic": {
+      "score": {
+        "components": {
+          "composition": 9.385,
+          "contrast": 10.0,
+          "coverage": 8.123,
+          "novelty": 0.412,
+          "stroke_length": 9.104,
+          "weather_fit": 8.684
+        },
+        "total": 8.005
+      }
+    },
+    "director": {
+      "score": {
+        "components": {
+          "composition": 9.385,
+          "contrast": 10.0,
+          "coverage": 7.076,
+          "novelty": 1.571,
+          "stroke_length": 9.104,
+          "weather_fit": 8.168
+        },
+        "total": 7.863
+      }
+    },
+    "explorer": {
+      "score": {
+        "components": {
+          "composition": 8.504,
+          "contrast": 10.0,
+          "coverage": 7.972,
+          "novelty": 1.678,
+          "stroke_length": 9.104,
+          "weather_fit": 8.684
+        },
+        "total": 7.936
+      }
+    }
+  },
+  "city": {
+    "brief": "Nersingen is a municipality in the District of Neu-Ulm in Bavaria, Germany. The neighbours are Neu-Ulm, Elchingen, Bibertal and Pfaffenhofen an der Roth.",
+    "continent": "Europe",
+    "country_name": "Germany",
+    "fact": "The neighbours are Neu-Ulm, Elchingen, Bibertal and Pfaffenhofen an der Roth.",
+    "fact_source": "https://en.wikipedia.org/wiki/Nersingen",
+    "known_for": "its local history, landscape, and community life",
+    "landmark": {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ulm-Wiblingen-Fugger.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "name": "Elchingen Abbey",
+      "source": "https://en.wikipedia.org/wiki/Elchingen_Abbey"
+    },
+    "person": {
+      "image": "",
+      "name": "People of Nersingen",
+      "source": "https://www.geonames.org/2866473"
+    },
+    "source": "https://en.wikipedia.org/wiki/Nersingen",
+    "source_label": "Wikipedia",
+    "source_status": "live"
+  },
+  "critique": {
+    "mutation": {
+      "flow_scale": 0.0005,
+      "horizon": -0.01
+    },
+    "source": "fallback",
+    "verdict": "The measured novelty score has the clearest room to improve."
+  },
+  "date": "2026-12-08",
+  "direction_rationale": "Deterministic weather direction used because cloud inference was unavailable.",
+  "direction_source": "fallback",
+  "errors": [
+    {
+      "component": "director",
+      "message": "Cloudflare response did not contain generated text"
+    },
+    {
+      "component": "critic",
+      "message": "Cloudflare response did not contain generated text"
+    }
+  ],
+  "palette": [
+    "#182236",
+    "#536579",
+    "#a8a6a0",
+    "#e7c8a2"
+  ],
+  "title": "Nersingen, Germany",
+  "weather": {
+    "apparent_temperature_c": -7.8,
+    "city": "Nersingen",
+    "cloud_cover": 100,
+    "country": "DE",
+    "country_name": "Germany",
+    "daylight_minutes": 507,
+    "geoname_id": "2866473",
+    "is_day": 0,
+    "latitude": 48.42829,
+    "local_time": "2026-12-08T03:45",
+    "longitude": 10.12356,
+    "precipitation_mm": 0.0,
+    "relative_humidity": 97,
+    "source": "Open-Meteo",
+    "sunrise": "07:57",
+    "sunset": "16:24",
+    "temperature_c": -3.6,
+    "timezone": "GMT+1",
+    "weather_code": 48,
+    "wind_direction": 229,
+    "wind_kph": 11.0
+  },
+  "winner": "critic",
+  "winning_genome": {
+    "curl": 0.99321,
+    "flow_scale": 0.01983,
+    "horizon": 0.32,
+    "light_x": 0.67086,
+    "light_y": 0.3141,
+    "opacity": 0.17335,
+    "step_length": 7.08026,
+    "steps": 25,
+    "stroke_count": 534,
+    "stroke_width": 2.2564
+  }
+}
