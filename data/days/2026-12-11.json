@@ -1,0 +1,141 @@
+{
+  "candidates": {
+    "champion": {
+      "score": {
+        "components": {
+          "composition": 8.103,
+          "contrast": 10.0,
+          "coverage": 7.953,
+          "novelty": 0.0,
+          "stroke_length": 9.827,
+          "weather_fit": 9.246
+        },
+        "total": 7.853
+      }
+    },
+    "critic": {
+      "score": {
+        "components": {
+          "composition": 8.103,
+          "contrast": 10.0,
+          "coverage": 7.953,
+          "novelty": 0.609,
+          "stroke_length": 9.827,
+          "weather_fit": 9.246
+        },
+        "total": 7.926
+      }
+    },
+    "director": {
+      "score": {
+        "components": {
+          "composition": 8.103,
+          "contrast": 10.0,
+          "coverage": 6.974,
+          "novelty": 1.506,
+          "stroke_length": 9.827,
+          "weather_fit": 8.561
+        },
+        "total": 7.734
+      }
+    },
+    "explorer": {
+      "score": {
+        "components": {
+          "composition": 7.759,
+          "contrast": 10.0,
+          "coverage": 9.115,
+          "novelty": 1.773,
+          "stroke_length": 9.85,
+          "weather_fit": 9.274
+        },
+        "total": 8.207
+      }
+    }
+  },
+  "city": {
+    "brief": "Ermont\u2013Eaubonne is a railway station between Ermont and Eaubonne, in the department of Val-d'Oise, France. It is an interchange station for commuter traffic in the northwestern suburbs of Paris. It is situated on the railway from Paris to Pontoise, and branch lines towards Valmondois, Argenteuil and Saint-Ouen. With 23 million passengers per year (2024), it is the busiest station of Val-d'Oise.",
+    "continent": "Europe",
+    "country_name": "France",
+    "fact": "It is an interchange station for commuter traffic in the northwestern suburbs of Paris.",
+    "fact_source": "https://en.wikipedia.org/wiki/Ermont%E2%80%93Eaubonne_station",
+    "known_for": "its local history, landscape, and community life",
+    "landmark": {
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ermont_-_Gare_du_Gros_Noyer_-_Saint-Prix_01.jpg/960px-Ermont_-_Gare_du_Gros_Noyer_-_Saint-Prix_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "name": "Gros Noyer\u2013Saint-Prix station",
+      "source": "https://en.wikipedia.org/wiki/Gros_Noyer%E2%80%93Saint-Prix_station"
+    },
+    "person": {
+      "image": "",
+      "name": "People of Franconville",
+      "source": "https://www.geonames.org/3017341"
+    },
+    "source": "https://en.wikipedia.org/wiki/Ermont%E2%80%93Eaubonne_station",
+    "source_label": "Wikipedia",
+    "source_status": "live"
+  },
+  "critique": {
+    "mutation": {
+      "flow_scale": 0.0005,
+      "horizon": -0.01
+    },
+    "source": "fallback",
+    "verdict": "The measured novelty score has the clearest room to improve."
+  },
+  "date": "2026-12-11",
+  "direction_rationale": "Deterministic weather direction used because cloud inference was unavailable.",
+  "direction_source": "fallback",
+  "errors": [
+    {
+      "component": "director",
+      "message": "Cloudflare response did not contain generated text"
+    },
+    {
+      "component": "critic",
+      "message": "Cloudflare response did not contain generated text"
+    }
+  ],
+  "palette": [
+    "#182236",
+    "#536579",
+    "#a8a6a0",
+    "#e7c8a2"
+  ],
+  "title": "Franconville, France",
+  "weather": {
+    "apparent_temperature_c": 7.1,
+    "city": "Franconville",
+    "cloud_cover": 96,
+    "country": "FR",
+    "country_name": "France",
+    "daylight_minutes": 499,
+    "geoname_id": "3017341",
+    "is_day": 0,
+    "latitude": 48.98333,
+    "local_time": "2026-12-11T07:30",
+    "longitude": 2.23333,
+    "precipitation_mm": 0.0,
+    "relative_humidity": 93,
+    "source": "Open-Meteo",
+    "sunrise": "08:34",
+    "sunset": "16:53",
+    "temperature_c": 8.9,
+    "timezone": "GMT+1",
+    "weather_code": 3,
+    "wind_direction": 304,
+    "wind_kph": 8.3
+  },
+  "winner": "explorer",
+  "winning_genome": {
+    "curl": 0.99867,
+    "flow_scale": 0.01983,
+    "horizon": 0.32,
+    "light_x": 0.72605,
+    "light_y": 0.29312,
+    "opacity": 0.13699,
+    "step_length": 7.68704,
+    "steps": 25,
+    "stroke_count": 520,
+    "stroke_width": 1.98281
+  }
+}
