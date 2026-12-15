@@ -1,0 +1,141 @@
+{
+  "candidates": {
+    "champion": {
+      "score": {
+        "components": {
+          "composition": 7.759,
+          "contrast": 10.0,
+          "coverage": 9.964,
+          "novelty": 0.0,
+          "stroke_length": 9.85,
+          "weather_fit": 8.1
+        },
+        "total": 7.936
+      }
+    },
+    "critic": {
+      "score": {
+        "components": {
+          "composition": 7.759,
+          "contrast": 10.0,
+          "coverage": 9.964,
+          "novelty": 0.442,
+          "stroke_length": 9.85,
+          "weather_fit": 8.1
+        },
+        "total": 7.989
+      }
+    },
+    "director": {
+      "score": {
+        "components": {
+          "composition": 7.759,
+          "contrast": 10.0,
+          "coverage": 8.537,
+          "novelty": 1.654,
+          "stroke_length": 9.85,
+          "weather_fit": 7.215
+        },
+        "total": 7.718
+      }
+    },
+    "explorer": {
+      "score": {
+        "components": {
+          "composition": 7.568,
+          "contrast": 10.0,
+          "coverage": 7.357,
+          "novelty": 2.21,
+          "stroke_length": 9.838,
+          "weather_fit": 8.641
+        },
+        "total": 7.785
+      }
+    }
+  },
+  "city": {
+    "brief": "Toul\u00e9pleu is a town in the far west of Ivory Coast, near the border with Liberia. It is a sub-prefecture and the seat of Toul\u00e9pleu Department in Cavally Region, Montagnes District. Toul\u00e9pleu is also a commune.",
+    "continent": "Africa",
+    "country_name": "Ivory Coast",
+    "fact": "It is a sub-prefecture and the seat of Toul\u00e9pleu Department in Cavally Region, Montagnes District.",
+    "fact_source": "https://en.wikipedia.org/wiki/Toul%C3%A9pleu",
+    "known_for": "its local history, landscape, and community life",
+    "landmark": {
+      "image": "",
+      "name": "Toul\u00e9pleu",
+      "source": "https://en.wikipedia.org/wiki/Toul%C3%A9pleu"
+    },
+    "person": {
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/GilbertGGroud.jpg/330px-GilbertGGroud.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "name": "Gilbert G. Groud",
+      "source": "https://en.wikipedia.org/wiki/Gilbert_G._Groud"
+    },
+    "source": "https://en.wikipedia.org/wiki/Toul%C3%A9pleu",
+    "source_label": "Wikipedia",
+    "source_status": "live"
+  },
+  "critique": {
+    "mutation": {
+      "flow_scale": 0.0005,
+      "horizon": -0.01
+    },
+    "source": "fallback",
+    "verdict": "The measured novelty score has the clearest room to improve."
+  },
+  "date": "2026-12-15",
+  "direction_rationale": "Deterministic weather direction used because cloud inference was unavailable.",
+  "direction_source": "fallback",
+  "errors": [
+    {
+      "component": "director",
+      "message": "Cloudflare response did not contain generated text"
+    },
+    {
+      "component": "critic",
+      "message": "Cloudflare response did not contain generated text"
+    }
+  ],
+  "palette": [
+    "#23203d",
+    "#d56d4b",
+    "#f2b866",
+    "#fff0bf"
+  ],
+  "title": "Toul\u00e9pleu, Ivory Coast",
+  "weather": {
+    "apparent_temperature_c": 28.3,
+    "city": "Toul\u00e9pleu",
+    "cloud_cover": 0,
+    "country": "CI",
+    "country_name": "Ivory Coast",
+    "daylight_minutes": 705,
+    "geoname_id": "2280335",
+    "is_day": 1,
+    "latitude": 6.57974,
+    "local_time": "2026-12-15T10:45",
+    "longitude": -8.41091,
+    "precipitation_mm": 0.0,
+    "relative_humidity": 41,
+    "source": "Open-Meteo",
+    "sunrise": "06:36",
+    "sunset": "18:21",
+    "temperature_c": 27.0,
+    "timezone": "GMT",
+    "weather_code": 0,
+    "wind_direction": 23,
+    "wind_kph": 5.1
+  },
+  "winner": "critic",
+  "winning_genome": {
+    "curl": 0.65122,
+    "flow_scale": 0.02083,
+    "horizon": 0.32,
+    "light_x": 0.72605,
+    "light_y": 0.29312,
+    "opacity": 0.13899,
+    "step_length": 7.68704,
+    "steps": 25,
+    "stroke_count": 486,
+    "stroke_width": 1.98281
+  }
+}
