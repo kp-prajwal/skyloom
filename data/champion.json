@@ -3,18 +3,18 @@
     "flow_scale": 0.0005,
     "horizon": -0.01
   },
-  "generation": 75,
+  "generation": 76,
   "genome": {
-    "curl": 0.86038,
-    "flow_scale": 0.02133,
-    "horizon": 0.33567,
-    "light_x": 0.72037,
-    "light_y": 0.33748,
-    "opacity": 0.1852,
-    "step_length": 8.1656,
+    "curl": 0.76226,
+    "flow_scale": 0.02269,
+    "horizon": 0.3609,
+    "light_x": 0.66166,
+    "light_y": 0.35414,
+    "opacity": 0.21718,
+    "step_length": 8.50661,
     "steps": 24,
     "stroke_count": 455,
     "stroke_width": 1.98281
   },
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }

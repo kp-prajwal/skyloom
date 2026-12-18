@@ -1,0 +1,141 @@
+{
+  "candidates": {
+    "champion": {
+      "score": {
+        "components": {
+          "composition": 8.317,
+          "contrast": 10.0,
+          "coverage": 9.486,
+          "novelty": 0.0,
+          "stroke_length": 9.588,
+          "weather_fit": 9.435
+        },
+        "total": 8.174
+      }
+    },
+    "critic": {
+      "score": {
+        "components": {
+          "composition": 8.317,
+          "contrast": 10.0,
+          "coverage": 9.486,
+          "novelty": 0.609,
+          "stroke_length": 9.588,
+          "weather_fit": 9.435
+        },
+        "total": 8.247
+      }
+    },
+    "director": {
+      "score": {
+        "components": {
+          "composition": 8.317,
+          "contrast": 10.0,
+          "coverage": 7.957,
+          "novelty": 1.818,
+          "stroke_length": 9.588,
+          "weather_fit": 8.482
+        },
+        "total": 7.945
+      }
+    },
+    "explorer": {
+      "score": {
+        "components": {
+          "composition": 9.331,
+          "contrast": 10.0,
+          "coverage": 9.97,
+          "novelty": 2.515,
+          "stroke_length": 9.024,
+          "weather_fit": 8.916
+        },
+        "total": 8.608
+      }
+    }
+  },
+  "city": {
+    "brief": "Shibam (Arabic: \u0634\u0650\u0628\u064e\u0627\u0645, romanized: Shib\u0101m), officially the Old Walled City of Shibam (Arabic: \u0645\u062f\u064a\u0646\u0629 \u0634\u0628\u0627\u0645 \u0627\u0644\u0642\u062f\u064a\u0645\u0629 \u0648\u0633\u0648\u0631\u0647\u0627), is a town in Wadi Hadhramaut in eastern Yemen with about 7,000 inhabitants. It is the seat of the Shibam District in the Hadhramaut Governorate. It is known for its mudbrick-made high-rise buildings, with some of the buildings reaching as high as eleven stories.",
+    "continent": "Asia",
+    "country_name": "Yemen",
+    "fact": "It is the seat of the Shibam District in the Hadhramaut Governorate.",
+    "fact_source": "https://en.wikipedia.org/wiki/Shibam",
+    "known_for": "its local history, landscape, and community life",
+    "landmark": {
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B4%D8%A8%D8%A7%D9%85_%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA.jpg/960px-%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B4%D8%A8%D8%A7%D9%85_%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "name": "Shib\u0101m",
+      "source": "https://en.wikipedia.org/wiki/Shibam"
+    },
+    "person": {
+      "image": "",
+      "name": "People of Shib\u0101m",
+      "source": "https://www.geonames.org/70676"
+    },
+    "source": "https://en.wikipedia.org/wiki/Shibam",
+    "source_label": "Wikipedia",
+    "source_status": "live"
+  },
+  "critique": {
+    "mutation": {
+      "flow_scale": 0.0005,
+      "horizon": -0.01
+    },
+    "source": "fallback",
+    "verdict": "The measured novelty score has the clearest room to improve."
+  },
+  "date": "2026-12-18",
+  "direction_rationale": "Deterministic weather direction used because cloud inference was unavailable.",
+  "direction_source": "fallback",
+  "errors": [
+    {
+      "component": "director",
+      "message": "Cloudflare response did not contain generated text"
+    },
+    {
+      "component": "critic",
+      "message": "Cloudflare response did not contain generated text"
+    }
+  ],
+  "palette": [
+    "#17263f",
+    "#527c94",
+    "#e19a67",
+    "#f5d7a4"
+  ],
+  "title": "Shib\u0101m, Yemen",
+  "weather": {
+    "apparent_temperature_c": 21.9,
+    "city": "Shib\u0101m",
+    "cloud_cover": 0,
+    "country": "YE",
+    "country_name": "Yemen",
+    "daylight_minutes": 671,
+    "geoname_id": "70676",
+    "is_day": 0,
+    "latitude": 15.92694,
+    "local_time": "2026-12-18T21:00",
+    "longitude": 48.62667,
+    "precipitation_mm": 0.0,
+    "relative_humidity": 35,
+    "source": "Open-Meteo",
+    "sunrise": "06:06",
+    "sunset": "17:17",
+    "temperature_c": 23.2,
+    "timezone": "GMT+3",
+    "weather_code": 0,
+    "wind_direction": 111,
+    "wind_kph": 4.0
+  },
+  "winner": "explorer",
+  "winning_genome": {
+    "curl": 0.76226,
+    "flow_scale": 0.02269,
+    "horizon": 0.3609,
+    "light_x": 0.66166,
+    "light_y": 0.35414,
+    "opacity": 0.21718,
+    "step_length": 8.50661,
+    "steps": 24,
+    "stroke_count": 455,
+    "stroke_width": 1.98281
+  }
+}
