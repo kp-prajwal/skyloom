@@ -3,10 +3,10 @@
     "flow_scale": 0.0005,
     "horizon": -0.01
   },
-  "generation": 82,
+  "generation": 83,
   "genome": {
     "curl": 0.73617,
-    "flow_scale": 0.02446,
+    "flow_scale": 0.02496,
     "horizon": 0.32,
     "light_x": 0.68697,
     "light_y": 0.35414,
@@ -16,5 +16,5 @@
     "stroke_count": 512,
     "stroke_width": 1.98281
   },
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }

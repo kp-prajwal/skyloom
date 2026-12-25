@@ -1,0 +1,141 @@
+{
+  "candidates": {
+    "champion": {
+      "score": {
+        "components": {
+          "composition": 9.092,
+          "contrast": 10.0,
+          "coverage": 9.649,
+          "novelty": 0.0,
+          "stroke_length": 9.803,
+          "weather_fit": 8.113
+        },
+        "total": 8.168
+      }
+    },
+    "critic": {
+      "score": {
+        "components": {
+          "composition": 9.092,
+          "contrast": 10.0,
+          "coverage": 9.649,
+          "novelty": 0.412,
+          "stroke_length": 9.803,
+          "weather_fit": 8.113
+        },
+        "total": 8.217
+      }
+    },
+    "director": {
+      "score": {
+        "components": {
+          "composition": 9.092,
+          "contrast": 10.0,
+          "coverage": 8.725,
+          "novelty": 1.493,
+          "stroke_length": 9.803,
+          "weather_fit": 7.36
+        },
+        "total": 8.045
+      }
+    },
+    "explorer": {
+      "score": {
+        "components": {
+          "composition": 8.63,
+          "contrast": 10.0,
+          "coverage": 9.408,
+          "novelty": 2.172,
+          "stroke_length": 9.258,
+          "weather_fit": 6.907
+        },
+        "total": 7.985
+      }
+    }
+  },
+  "city": {
+    "brief": "Gogounou [g\u0254.gu.nu] is a town, arrondissement and commune in the Alibori Department of Benin, about 35 kilometres south of Kandi. The commune covers an area of 4910 square kilometres and as of 2013 had a population of 117,793 people.",
+    "continent": "Africa",
+    "country_name": "Benin",
+    "fact": "The commune covers an area of 4910 square kilometres and as of 2013 had a population of 117,793 people.",
+    "fact_source": "https://en.wikipedia.org/wiki/Gogounou",
+    "known_for": "its local history, landscape, and community life",
+    "landmark": {
+      "image": "",
+      "name": "Gogounou",
+      "source": "https://en.wikipedia.org/wiki/Gogounou"
+    },
+    "person": {
+      "image": "",
+      "name": "People of Gogounou",
+      "source": "https://www.geonames.org/2394087"
+    },
+    "source": "https://en.wikipedia.org/wiki/Gogounou",
+    "source_label": "Wikipedia",
+    "source_status": "live"
+  },
+  "critique": {
+    "mutation": {
+      "flow_scale": 0.0005,
+      "horizon": -0.01
+    },
+    "source": "fallback",
+    "verdict": "The measured novelty score has the clearest room to improve."
+  },
+  "date": "2026-12-25",
+  "direction_rationale": "Deterministic weather direction used because cloud inference was unavailable.",
+  "direction_source": "fallback",
+  "errors": [
+    {
+      "component": "director",
+      "message": "Cloudflare response did not contain generated text"
+    },
+    {
+      "component": "critic",
+      "message": "Cloudflare response did not contain generated text"
+    }
+  ],
+  "palette": [
+    "#182236",
+    "#536579",
+    "#a8a6a0",
+    "#e7c8a2"
+  ],
+  "title": "Gogounou, Benin",
+  "weather": {
+    "apparent_temperature_c": 23.3,
+    "city": "Gogounou",
+    "cloud_cover": 98,
+    "country": "BJ",
+    "country_name": "Benin",
+    "daylight_minutes": 690,
+    "geoname_id": "2394087",
+    "is_day": 0,
+    "latitude": 10.8399,
+    "local_time": "2026-12-25T20:15",
+    "longitude": 2.83174,
+    "precipitation_mm": 0.0,
+    "relative_humidity": 32,
+    "source": "Open-Meteo",
+    "sunrise": "07:03",
+    "sunset": "18:33",
+    "temperature_c": 25.0,
+    "timezone": "GMT+1",
+    "weather_code": 3,
+    "wind_direction": 325,
+    "wind_kph": 7.2
+  },
+  "winner": "critic",
+  "winning_genome": {
+    "curl": 0.73617,
+    "flow_scale": 0.02496,
+    "horizon": 0.32,
+    "light_x": 0.68697,
+    "light_y": 0.35414,
+    "opacity": 0.21718,
+    "step_length": 7.79791,
+    "steps": 24,
+    "stroke_count": 512,
+    "stroke_width": 1.98281
+  }
+}
