@@ -1,0 +1,141 @@
+{
+  "candidates": {
+    "champion": {
+      "score": {
+        "components": {
+          "composition": 9.092,
+          "contrast": 10.0,
+          "coverage": 9.281,
+          "novelty": 0.0,
+          "stroke_length": 8.515,
+          "weather_fit": 9.309
+        },
+        "total": 8.123
+      }
+    },
+    "critic": {
+      "score": {
+        "components": {
+          "composition": 9.092,
+          "contrast": 10.0,
+          "coverage": 9.281,
+          "novelty": 0.468,
+          "stroke_length": 8.515,
+          "weather_fit": 9.309
+        },
+        "total": 8.18
+      }
+    },
+    "director": {
+      "score": {
+        "components": {
+          "composition": 9.092,
+          "contrast": 10.0,
+          "coverage": 9.734,
+          "novelty": 1.71,
+          "stroke_length": 8.515,
+          "weather_fit": 8.393
+        },
+        "total": 8.245
+      }
+    },
+    "explorer": {
+      "score": {
+        "components": {
+          "composition": 8.734,
+          "contrast": 10.0,
+          "coverage": 8.321,
+          "novelty": 1.586,
+          "stroke_length": 9.076,
+          "weather_fit": 9.425
+        },
+        "total": 8.168
+      }
+    }
+  },
+  "city": {
+    "brief": "Novomyrhorod (Ukrainian: \u041d\u043e\u0432\u043e\u043c\u0438\u0440\u0433\u043e\u0440\u043e\u0434, IPA: [nowo\u02c8m\u026ar\u0266orod] ) is a city in Novoukrainka Raion, Kirovohrad Oblast, central Ukraine, in the southern part of the Middle Dnieper area. It hosts the administration of Novomyrhorod urban hromada, one of the hromadas of Ukraine. The population of Novomyrhorod is approximately 10,715 (2022 estimate). Novomyrhorod is situated on the banks of the Velyka Vys River.",
+    "continent": "Europe",
+    "country_name": "Ukraine",
+    "fact": "It hosts the administration of Novomyrhorod urban hromada, one of the hromadas of Ukraine.",
+    "fact_source": "https://en.wikipedia.org/wiki/Novomyrhorod",
+    "known_for": "its local history, landscape, and community life",
+    "landmark": {
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Novomyrhorod_Montage.jpg/960px-Novomyrhorod_Montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "name": "Novomyrhorod",
+      "source": "https://en.wikipedia.org/wiki/Novomyrhorod"
+    },
+    "person": {
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/57_Obolenskiy_Evgeniy_Petrovich.jpg/330px-57_Obolenskiy_Evgeniy_Petrovich.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "name": "Evgenii Petrovich Obolenskii",
+      "source": "https://en.wikipedia.org/wiki/Yevgeny_Obolensky"
+    },
+    "source": "https://en.wikipedia.org/wiki/Novomyrhorod",
+    "source_label": "Wikipedia",
+    "source_status": "live"
+  },
+  "critique": {
+    "mutation": {
+      "flow_scale": 0.0005,
+      "horizon": -0.01
+    },
+    "source": "fallback",
+    "verdict": "The measured novelty score has the clearest room to improve."
+  },
+  "date": "2026-12-27",
+  "direction_rationale": "Deterministic weather direction used because cloud inference was unavailable.",
+  "direction_source": "fallback",
+  "errors": [
+    {
+      "component": "director",
+      "message": "Cloudflare response did not contain generated text"
+    },
+    {
+      "component": "critic",
+      "message": "Cloudflare response did not contain generated text"
+    }
+  ],
+  "palette": [
+    "#182236",
+    "#536579",
+    "#a8a6a0",
+    "#e7c8a2"
+  ],
+  "title": "Novomyrhorod, Ukraine",
+  "weather": {
+    "apparent_temperature_c": -2.6,
+    "city": "Novomyrhorod",
+    "cloud_cover": 100,
+    "country": "UA",
+    "country_name": "Ukraine",
+    "daylight_minutes": 496,
+    "geoname_id": "699453",
+    "is_day": 0,
+    "latitude": 48.79345,
+    "local_time": "2026-12-27T20:15",
+    "longitude": 31.64904,
+    "precipitation_mm": 0.0,
+    "relative_humidity": 99,
+    "source": "Open-Meteo",
+    "sunrise": "07:46",
+    "sunset": "16:02",
+    "temperature_c": 0.1,
+    "timezone": "GMT+2",
+    "weather_code": 45,
+    "wind_direction": 51,
+    "wind_kph": 4.6
+  },
+  "winner": "director",
+  "winning_genome": {
+    "curl": 0.68688,
+    "flow_scale": 0.02353,
+    "horizon": 0.34495,
+    "light_x": 0.68697,
+    "light_y": 0.35414,
+    "opacity": 0.18968,
+    "step_length": 8.13603,
+    "steps": 26,
+    "stroke_count": 502,
+    "stroke_width": 1.77707
+  }
+}
