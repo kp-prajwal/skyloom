@@ -1,0 +1,141 @@
+{
+  "candidates": {
+    "champion": {
+      "score": {
+        "components": {
+          "composition": 9.059,
+          "contrast": 10.0,
+          "coverage": 9.654,
+          "novelty": 0.0,
+          "stroke_length": 7.564,
+          "weather_fit": 8.37
+        },
+        "total": 7.872
+      }
+    },
+    "critic": {
+      "score": {
+        "components": {
+          "composition": 9.059,
+          "contrast": 10.0,
+          "coverage": 9.654,
+          "novelty": 0.609,
+          "stroke_length": 7.564,
+          "weather_fit": 8.37
+        },
+        "total": 7.945
+      }
+    },
+    "director": {
+      "score": {
+        "components": {
+          "composition": 9.059,
+          "contrast": 10.0,
+          "coverage": 9.4,
+          "novelty": 1.771,
+          "stroke_length": 7.564,
+          "weather_fit": 7.316
+        },
+        "total": 7.849
+      }
+    },
+    "explorer": {
+      "score": {
+        "components": {
+          "composition": 8.139,
+          "contrast": 10.0,
+          "coverage": 9.654,
+          "novelty": 1.395,
+          "stroke_length": 7.564,
+          "weather_fit": 8.788
+        },
+        "total": 7.912
+      }
+    }
+  },
+  "city": {
+    "brief": "Sujangarh is a city and Sub District in Churu District in the Shekhawati region of Rajasthan, India. Sujangarh lies on the Churu city-Pali Highway (NH 65) and Hanumangarh-Kishangarh Mega Highway. The town is well known for a second Tirupati Balaji Temple.The first one being in Tirumala \u2013 the Tirupati Balaji Venkateshwar Mandir. It is the first of its kind built in South Indian style, in Rajasthan.",
+    "continent": "Asia",
+    "country_name": "India",
+    "fact": "Sujangarh lies on the Churu city-Pali Highway (NH 65) and Hanumangarh-Kishangarh Mega Highway.",
+    "fact_source": "https://en.wikipedia.org/wiki/Sujangarh",
+    "known_for": "its local history, landscape, and community life",
+    "landmark": {
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Marble_beauty_of_ahimsa.jpg/960px-Marble_beauty_of_ahimsa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "name": "Ladnu Jain temple",
+      "source": "https://en.wikipedia.org/wiki/Ladnu_Jain_temple"
+    },
+    "person": {
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/d7/Khemchand_Prakash.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "name": "Khemchand Prakash",
+      "source": "https://en.wikipedia.org/wiki/Khemchand_Prakash"
+    },
+    "source": "https://en.wikipedia.org/wiki/Sujangarh",
+    "source_label": "Wikipedia",
+    "source_status": "live"
+  },
+  "critique": {
+    "mutation": {
+      "flow_scale": 0.0005,
+      "horizon": -0.01
+    },
+    "source": "fallback",
+    "verdict": "The measured novelty score has the clearest room to improve."
+  },
+  "date": "2027-01-01",
+  "direction_rationale": "Deterministic weather direction used because cloud inference was unavailable.",
+  "direction_source": "fallback",
+  "errors": [
+    {
+      "component": "director",
+      "message": "Cloudflare response did not contain generated text"
+    },
+    {
+      "component": "critic",
+      "message": "Cloudflare response did not contain generated text"
+    }
+  ],
+  "palette": [
+    "#182236",
+    "#536579",
+    "#a8a6a0",
+    "#e7c8a2"
+  ],
+  "title": "S\u016bj\u0101ngarh, India",
+  "weather": {
+    "apparent_temperature_c": 8.6,
+    "city": "S\u016bj\u0101ngarh",
+    "cloud_cover": 100,
+    "country": "IN",
+    "country_name": "India",
+    "daylight_minutes": 627,
+    "geoname_id": "1255560",
+    "is_day": 0,
+    "latitude": 27.7,
+    "local_time": "2027-01-02T02:15",
+    "longitude": 74.46667,
+    "precipitation_mm": 0.0,
+    "relative_humidity": 59,
+    "source": "Open-Meteo",
+    "sunrise": "07:22",
+    "sunset": "17:49",
+    "temperature_c": 10.6,
+    "timezone": "GMT+5:30",
+    "weather_code": 3,
+    "wind_direction": 73,
+    "wind_kph": 2.4
+  },
+  "winner": "critic",
+  "winning_genome": {
+    "curl": 0.59616,
+    "flow_scale": 0.02087,
+    "horizon": 0.32448,
+    "light_x": 0.66628,
+    "light_y": 0.36343,
+    "opacity": 0.19934,
+    "step_length": 9.38821,
+    "steps": 24,
+    "stroke_count": 497,
+    "stroke_width": 1.60174
+  }
+}
